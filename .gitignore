@@ -1,0 +1,18 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local data, model checkpoints, and generated artifacts
+data/
+models/
+outputs/
+asr-train/parakeet-tdt-0.6b-v3-ycsep/
+
+# Environment and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+# API and utilities
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+requests==2.32.3
+pandas==2.2.3
+tqdm==4.67.1
+jiwer==3.0.5
+
+# ASR model stack
+# These generic torch requirements are portable. For NVIDIA GPU acceleration,
+# install a CUDA-enabled PyTorch build after this file, for example:
+# python -m pip install --upgrade torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch>=2.4.0
+torchaudio>=2.4.0
+accelerate>=1.2.0
+datasets[audio]>=3.2.0
+evaluate>=0.4.3
+soundfile>=0.12.1
+librosa>=0.10.2.post1
+
+# Parakeet-TDT support may require a Transformers build newer than PyPI.
+git+https://github.com/huggingface/transformers.git
+
+# Notebook environment
+jupyter>=1.1.1
+matplotlib>=3.9.0
